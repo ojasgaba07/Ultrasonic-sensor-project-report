@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channel>
+  <id type="integer">3095453</id>
+  <name>IOT Project</name>
+  <latitude type="decimal">0.0</latitude>
+  <longitude type="decimal">0.0</longitude>
+  <field1>ultrasonic sensor reading</field1>
+  <created-at type="dateTime">2025-09-30T04:54:49Z</created-at>
+  <updated-at type="dateTime">2025-09-30T04:54:49Z</updated-at>
+  <last-entry-id type="integer">75</last-entry-id>
+  <feeds type="array">
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:56:33Z</created-at>
+      <entry-id type="integer">1</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:56:54Z</created-at>
+      <entry-id type="integer">2</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:57:43Z</created-at>
+      <entry-id type="integer">3</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:58:05Z</created-at>
+      <entry-id type="integer">4</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:58:28Z</created-at>
+      <entry-id type="integer">5</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:59:19Z</created-at>
+      <entry-id type="integer">6</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T04:59:42Z</created-at>
+      <entry-id type="integer">7</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:00:04Z</created-at>
+      <entry-id type="integer">8</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:00:28Z</created-at>
+      <entry-id type="integer">9</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:00:50Z</created-at>
+      <entry-id type="integer">10</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:01:12Z</created-at>
+      <entry-id type="integer">11</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:01:36Z</created-at>
+      <entry-id type="integer">12</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:01:59Z</created-at>
+      <entry-id type="integer">13</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:02:24Z</created-at>
+      <entry-id type="integer">14</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:02:47Z</created-at>
+      <entry-id type="integer">15</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:03:08Z</created-at>
+      <entry-id type="integer">16</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:03:31Z</created-at>
+      <entry-id type="integer">17</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:03:54Z</created-at>
+      <entry-id type="integer">18</entry-id>
+      <field1>3</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:04:16Z</created-at>
+      <entry-id type="integer">19</entry-id>
+      <field1>3</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:04:46Z</created-at>
+      <entry-id type="integer">20</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:05:10Z</created-at>
+      <entry-id type="integer">21</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:05:56Z</created-at>
+      <entry-id type="integer">22</entry-id>
+      <field1>7</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:06:18Z</created-at>
+      <entry-id type="integer">23</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:06:40Z</created-at>
+      <entry-id type="integer">24</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:07:02Z</created-at>
+      <entry-id type="integer">25</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:07:25Z</created-at>
+      <entry-id type="integer">26</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:07:48Z</created-at>
+      <entry-id type="integer">27</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:08:10Z</created-at>
+      <entry-id type="integer">28</entry-id>
+      <field1>3</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:08:34Z</created-at>
+      <entry-id type="integer">29</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:08:56Z</created-at>
+      <entry-id type="integer">30</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:09:17Z</created-at>
+      <entry-id type="integer">31</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:09:39Z</created-at>
+      <entry-id type="integer">32</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:10:01Z</created-at>
+      <entry-id type="integer">33</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:10:22Z</created-at>
+      <entry-id type="integer">34</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:10:44Z</created-at>
+      <entry-id type="integer">35</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:11:06Z</created-at>
+      <entry-id type="integer">36</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:11:28Z</created-at>
+      <entry-id type="integer">37</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:11:49Z</created-at>
+      <entry-id type="integer">38</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:12:11Z</created-at>
+      <entry-id type="integer">39</entry-id>
+      <field1>4</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:12:32Z</created-at>
+      <entry-id type="integer">40</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:12:54Z</created-at>
+      <entry-id type="integer">41</entry-id>
+      <field1>1</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:13:16Z</created-at>
+      <entry-id type="integer">42</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:14:11Z</created-at>
+      <entry-id type="integer">43</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:14:35Z</created-at>
+      <entry-id type="integer">44</entry-id>
+      <field1>3</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:14:58Z</created-at>
+      <entry-id type="integer">45</entry-id>
+      <field1>3</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:15:23Z</created-at>
+      <entry-id type="integer">46</entry-id>
+      <field1>3</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:15:45Z</created-at>
+      <entry-id type="integer">47</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:16:34Z</created-at>
+      <entry-id type="integer">48</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:16:57Z</created-at>
+      <entry-id type="integer">49</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:17:19Z</created-at>
+      <entry-id type="integer">50</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:17:40Z</created-at>
+      <entry-id type="integer">51</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:18:02Z</created-at>
+      <entry-id type="integer">52</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:18:25Z</created-at>
+      <entry-id type="integer">53</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:18:47Z</created-at>
+      <entry-id type="integer">54</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:19:08Z</created-at>
+      <entry-id type="integer">55</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:19:30Z</created-at>
+      <entry-id type="integer">56</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:19:52Z</created-at>
+      <entry-id type="integer">57</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:20:14Z</created-at>
+      <entry-id type="integer">58</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:20:39Z</created-at>
+      <entry-id type="integer">59</entry-id>
+      <field1>6</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:21:05Z</created-at>
+      <entry-id type="integer">60</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:21:27Z</created-at>
+      <entry-id type="integer">61</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:22:22Z</created-at>
+      <entry-id type="integer">62</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:22:45Z</created-at>
+      <entry-id type="integer">63</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:23:11Z</created-at>
+      <entry-id type="integer">64</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:23:33Z</created-at>
+      <entry-id type="integer">65</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:23:55Z</created-at>
+      <entry-id type="integer">66</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:24:17Z</created-at>
+      <entry-id type="integer">67</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:24:39Z</created-at>
+      <entry-id type="integer">68</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:25:27Z</created-at>
+      <entry-id type="integer">69</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:25:49Z</created-at>
+      <entry-id type="integer">70</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:26:12Z</created-at>
+      <entry-id type="integer">71</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:26:39Z</created-at>
+      <entry-id type="integer">72</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:27:01Z</created-at>
+      <entry-id type="integer">73</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:27:25Z</created-at>
+      <entry-id type="integer">74</entry-id>
+      <field1>5</field1>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2025-10-03T05:27:46Z</created-at>
+      <entry-id type="integer">75</entry-id>
+      <field1>5</field1>
+    </feed>
+  </feeds>
+</channel>
